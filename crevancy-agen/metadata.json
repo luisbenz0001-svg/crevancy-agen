@@ -1,0 +1,7 @@
+{
+  "name": "Crevancy Training Agent",
+  "description": "AI-powered influencer marketing sales simulation for training outreach calls.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
